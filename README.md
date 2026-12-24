@@ -4,6 +4,17 @@
 
 ---
 
+## 🚀 নতুন agent হলে এখান থেকে শুরু করুন (পড়ার ক্রম)
+
+1. **[`SESSION_LOG.md`](SESSION_LOG.md)** — 🗺️ Mind Map (২ মিনিটে পুরো চিত্র) + 📜 কালানুক্রমিক সব কথোপকথন/সিদ্ধান্ত/কাজের backup। **সবচেয়ে আগে এটা পড়ুন।**
+2. এই README-র **HANDOFF** section — rules, environment commands, workflow।
+3. `storyboard.md` + সর্বশেষ `renders/` দেখুন।
+
+> ⚠️ **Standing rule:** প্রতিটা session শেষে `SESSION_LOG.md` + এই README status আপডেট করে commit+push করতে হবে — যাতে ইউজারের পরের AI agent কনটিনিউ করতে পারে।
+> 💸 **সবকিছু FREE:** ইউজারের কোনো পেইড সেবা নেই — কোনো paid tool/agent subscription নয়।
+
+---
+
 ## 📌 নতুন agent পড়ুন — এখান থেকে context নিন (HANDOFF)
 
 আপনি যদি নতুন agent হয়ে এই repo-তে আসেন, তাহলে **এই section-টাই আপনার starting point**। এখানে পুরো কাজের ইতিহাস, ইউজারের চাহিদা, plan আর কোথায় থেমেছে — সব আছে।
@@ -98,5 +109,7 @@
 1. ❌ No AI-generated images — ever. সব code-drawn।
 2. 🗣️ ইউজারকে প্রতিটা ধাপে ask করুন; বাংলায় কথা বলুন; ছোট ধাপে এগোন।
 3. 💾 সবকিছু এই repo-তে commit করুন + progress log update করুন।
-4. 🎬 Render: এখন থেকে GitHub-এ (Actions) — pending setup, ইউজারকে confirm করে।
+4. 🎬 Render: এখন থেকে GitHub-এ (Actions, free) — pending setup, ইউজার approve করেছেন।
 5. 🧑 Character face একটাই source component থেকে আসবে — কোথাও আলাদা করে আঁকবেন না।
+6. 📜 **প্রতিটা session শেষে `SESSION_LOG.md`-তে chronological entry + mind-map update করে push করুন** — নতুন agent এখান থেকে দ্রুত context নেবে।
+7. 💸 **সব FREE** — কোনো paid agent/service/subscription নয় (ইউজারের নির্দেশ)। GitHub Copilot agents বাতিল।
