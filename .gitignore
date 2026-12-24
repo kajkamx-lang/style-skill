@@ -1,0 +1,5 @@
+node_modules/
+remotion/out/
+cpp/out/
+cpp/render
+npm-debug.log*
